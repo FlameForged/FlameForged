@@ -16,11 +16,11 @@ Current Focus
 
 Featured Projects
 
-Third-Space Cognition Dataset
+### [Third-Space Cognition Dataset](https://github.com/FlameForged/-third-space-cognition-dataset)
 
 Small exploratory qualitative dataset of coded human-AI interaction observations related to conversational AI behavior, HCI dynamics, personalization safety, and AI evaluation.
 
-Affective Agent Prototype
+### [Affective Agent Prototype](https://github.com/FlameForged/affective-agent-prototype)
 
 Exploratory Python prototype modeling affective state, symbolic interaction, memory logging, and autonomous behavior loops in an AI-inspired agent.
 
