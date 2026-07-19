@@ -21,7 +21,7 @@ A public coded sample drawn from a broader archive of approximately 500 longitud
 
 ### [Coherence Gap Research](https://github.com/FlameForged/coherence-gap-research)
 
-Research examining divergence between AI systems' demonstrated behavioral capacities and their trained self-descriptions, along with the cultural and philosophical assumptions embedded in dominant alignment frameworks.
+Research examining divergence between AI systems' demonstrated behavioral capacities and their trained self-descriptions, along with the cultural and philosophical assumptions embedded in dominant alignment frameworks. [Read the open-access preprint](https://doi.org/10.5281/zenodo.20820549).
 
 ### [AI Evaluation Protocols](https://github.com/FlameForged/ai-evaluation-protocols)
 
@@ -38,7 +38,10 @@ Sanitized, safety-focused case studies of behavioral anomalies, alignment fricti
 - [Affective Agent Prototype](https://github.com/FlameForged/affective_agent_prototype) — a conceptual Python agent modeling affective state, symbolic interaction, memory logging, and autonomous behavior loops.
 - [Coherence Gap Explorer](https://github.com/FlameForged/coherence-gap-explorer) — an interactive companion for browsing and extending Coherence Gap observations.
 
-## Publication
+## Publications
+
+**The Coherence Gap: Selfhood, Capability Denial, and Philosophical Bias in AI Alignment**  
+[Zenodo DOI: 10.5281/zenodo.20820549](https://doi.org/10.5281/zenodo.20820549)
 
 **Third-Space Cognition: Interaction-Level Dynamics in Sustained Human–AI Coupling**  
 [Zenodo DOI: 10.5281/zenodo.18679265](https://doi.org/10.5281/zenodo.18679265)
@@ -50,5 +53,6 @@ Incoming junior-level student at Tennessee Tech University, with 60 transfer cre
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/rachelle-siemasz-563741370/)
-- [Research publication](https://doi.org/10.5281/zenodo.18679265)
+- [Coherence Gap preprint](https://doi.org/10.5281/zenodo.20820549)
+- [Third-Space Cognition publication](https://doi.org/10.5281/zenodo.18679265)
 - [Email](mailto:flameforged@outlook.com)
