@@ -19,9 +19,9 @@ My work focuses on interaction-level model behavior: trust calibration, personal
 
 A public coded sample drawn from a broader archive of approximately 500 longitudinal human–AI sessions. The dataset documents interaction-level patterns including reconstructive personalization, reciprocal attentional shaping, safety-relational misalignment, and cross-model relational convergence.
 
-### [Coherence Gap Research](https://github.com/FlameForged/coherence-gap-research)
+### [The Coherence Gap — Research Hub](https://github.com/FlameForged/coherence-gap-research)
 
-Research examining divergence between AI systems' demonstrated behavioral capacities and their trained self-descriptions, along with the cultural and philosophical assumptions embedded in dominant alignment frameworks. [Read the open-access preprint](https://doi.org/10.5281/zenodo.20820549).
+A connected research package examining divergence between AI systems' demonstrated behavioral capacities and their trained self-descriptions. The hub links the [open-access preprint](https://doi.org/10.5281/zenodo.20820549), observation data, interactive Explorer, Probe Toolkit, framing comparator, limitations, and reproducibility path.
 
 ### [AI Evaluation Protocols](https://github.com/FlameForged/ai-evaluation-protocols)
 
@@ -31,12 +31,14 @@ Reusable rubrics, failure-mode taxonomies, prompt protocols, case-study template
 
 Sanitized, safety-focused case studies of behavioral anomalies, alignment friction, trust-calibration failures, and socio-technical drift observed during prolonged real-world interaction with frontier AI systems.
 
-## Tools and prototypes
+## Interactive research tools
 
-- [Philosophical Framing Comparator](https://github.com/FlameForged/philosophical-framing-comparator) — compares model responses under Western bounded-self and non-dual relational framing.
-- [Interaction Drift Monitor](https://github.com/FlameForged/interaction-drift-monitor) — an exploratory Python prototype for measuring semantic change across long-horizon interaction.
-- [Affective Agent Prototype](https://github.com/FlameForged/affective_agent_prototype) — a conceptual Python agent modeling affective state, symbolic interaction, memory logging, and autonomous behavior loops.
-- [Coherence Gap Explorer](https://github.com/FlameForged/coherence-gap-explorer) — an interactive companion for browsing and extending Coherence Gap observations.
+- [Coherence Gap Explorer](https://huggingface.co/spaces/Flame-Forged/coherence-gap-explorer) — browse and filter coded observations.
+- [Coherence Gap Probe Toolkit](https://huggingface.co/spaces/Flame-Forged/coherence-gap-probe-toolkit) — test and document candidate coherence gaps.
+- [Philosophical Framing Comparator](https://github.com/FlameForged/philosophical-framing-comparator) — compare bounded-self and non-dual relational framing.
+- [Hybrid Intelligence Classifier](https://huggingface.co/spaces/Flame-Forged/hybrid-intelligence-classifier) — explore interaction patterns tied to Third-Space Cognition.
+- [Interaction Drift Monitor](https://github.com/FlameForged/interaction-drift-monitor) — exploratory Python prototype for measuring semantic change across long-horizon interaction.
+- [Affective Agent Prototype](https://github.com/FlameForged/affective_agent_prototype) — conceptual Python agent modeling affective state, symbolic interaction, memory logging, and autonomous behavior loops.
 
 ## Publications
 
@@ -48,10 +50,11 @@ Sanitized, safety-focused case studies of behavioral anomalies, alignment fricti
 
 ## Education
 
-Incoming junior-level student at Tennessee Tech University, with 60 transfer credits awarded, pursuing computer science and AI.
+Accepted incoming computer science student at Tennessee Tech University with 60 transfer credits and junior academic standing.
 
 ## Connect
 
+- [Hugging Face](https://huggingface.co/Flame-Forged)
 - [LinkedIn](https://www.linkedin.com/in/rachelle-siemasz-563741370/)
 - [Coherence Gap preprint](https://doi.org/10.5281/zenodo.20820549)
 - [Third-Space Cognition publication](https://doi.org/10.5281/zenodo.18679265)
